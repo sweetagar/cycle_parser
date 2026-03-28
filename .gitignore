@@ -1,0 +1,27 @@
+# python environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+
+
+# temp files
+data/
+tmp
+dev-in-progress
+*_log.txt
+
+# config file
+*.cfg
+
+#py_install interim files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.spec
+# distribution / packaging
+.Python
+build/
+dist/
