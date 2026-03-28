@@ -5,7 +5,7 @@ Automatically detects and parses both History Reports and Backtest Reports.
 Features unified parsing logic with automatic report type detection.
 Supports both live trading history and MT4 strategy tester reports.
 """
-# pyinstaller --onefile --add-data "cycle_parser.ico;." --icon=cycle_parser.ico -w --name=cycle_parser_v2.exe cycle_parser_gui_rovo_v2.py
+# pyinstaller --onefile --add-data "cycle_parser.ico;." --icon=cycle_parser.ico -w --name=cycle_parser_v091.exe cycle_parser_gui_v091.py
 
 import tkinter as tk
 from tkinter import ttk, filedialog, scrolledtext
